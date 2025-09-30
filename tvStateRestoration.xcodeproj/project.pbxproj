@@ -10,9 +10,22 @@
 		E245D40B2E8A8C3300FF1C8C /* tvStateRestoration.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = tvStateRestoration.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E2776C372E8C124200214999 /* Exceptions for "tvStateRestoration" folder in "tvStateRestoration" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E245D40A2E8A8C3300FF1C8C /* tvStateRestoration */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E245D40D2E8A8C3300FF1C8C /* tvStateRestoration */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E2776C372E8C124200214999 /* Exceptions for "tvStateRestoration" folder in "tvStateRestoration" target */,
+			);
 			path = tvStateRestoration;
 			sourceTree = "<group>";
 		};
@@ -255,8 +268,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = MDJJ4GL3QH;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = tvStateRestoration/Info.plist;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -284,8 +297,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = MDJJ4GL3QH;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = tvStateRestoration/Info.plist;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
